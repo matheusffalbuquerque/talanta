@@ -1,0 +1,65 @@
+# Node
+node_modules/
+
+# Next.js build output
+.next/
+out/
+build/
+.next/cache/
+
+# Production
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Runtime files
+pids/
+*.pid
+*.pid.lock
+
+# Coverage
+coverage/
+
+# dotenv environment variables (keep example files)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Cache and build folders
+.cache/
+.parcel-cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# ESLint
+.eslintcache
+
+# Misc
+*.tgz
+node-repl-history
+
+# Vercel / Netlify / Firebase
+.vercel/
+/.netlify/
+.firebase/
+
+# Docker
+docker-compose.override.yml
+.env.docker
